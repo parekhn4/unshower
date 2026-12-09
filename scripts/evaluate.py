@@ -12,8 +12,8 @@ import numpy as np
 import torch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from tunfold.backbone import mirror  # noqa: E402
-from tunfold.model import TokenCINN  # noqa: E402
+from unshower.backbone import mirror  # noqa: E402
+from unshower.model import TokenCINN  # noqa: E402
 
 cache, run = sys.argv[1], Path(sys.argv[2])
 ND = int(sys.argv[3]) if len(sys.argv) > 3 else 20

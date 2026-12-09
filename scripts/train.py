@@ -20,7 +20,7 @@ import numpy as np
 import torch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from tunfold.model import TokenCINN  # noqa: E402
+from unshower.model import TokenCINN  # noqa: E402
 
 ap = argparse.ArgumentParser()
 ap.add_argument("cache"); ap.add_argument("run")

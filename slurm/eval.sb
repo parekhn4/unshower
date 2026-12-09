@@ -3,11 +3,11 @@
 #SBATCH --gpus=v100s:1
 #SBATCH --cpus-per-task=4
 #SBATCH --mem=48G
-#SBATCH --job-name=tunfold_eval
-# usage (from ~/tunfold): sbatch --output=runs/NAME/eval-%j.out slurm/eval.sb CACHE runs/NAME [N_DRAWS]
+#SBATCH --job-name=unshower_eval
+# usage (from ~/unshower): sbatch --output=runs/NAME/eval-%j.out slurm/eval.sb CACHE runs/NAME [N_DRAWS]
 source /etc/profile || true
 module load PyTorch/2.1.2-foss-2023a-CUDA-12.1.1 >/dev/null 2>&1
 export PYTHONPATH=/mnt/home/parekhn4/HiggsPlus2Jets/venv-hpcc/lib/python3.11/site-packages:$PYTHONPATH
-cd /mnt/home/parekhn4/tunfold
+cd /mnt/home/parekhn4/unshower
 python -u scripts/evaluate.py "$1" "$2" "${3:-20}" < /dev/null
 echo "evaluate.py rc=$?"
